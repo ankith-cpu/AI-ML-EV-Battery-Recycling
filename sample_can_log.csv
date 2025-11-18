@@ -1,0 +1,4 @@
+timestamp,pack_id,avg_voltage,avg_current,avg_temp,cycles,internal_res_mOhm,chemistry,pack_mass_kg
+2025-11-17 10:00:00,PACK_A,360.5,12,28,450,15,NMC,320
+2025-11-17 11:00:00,PACK_B,355.2,8.5,26.5,1200,35,LFP,340
+2025-11-17 12:00:00,PACK_C,362,5,30,900,22,NMC,300
